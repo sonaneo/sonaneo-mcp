@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "com.sonaneo/sonaneo",
+  "title": "Sonaneo",
+  "description": "Public info about Sonaneo's AI voice agent and account signup from your agent.",
+  "version": "1.0.0",
+  "websiteUrl": "https://sonaneo.com",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://sonaneo.com/mcp"
+    }
+  ]
+}
